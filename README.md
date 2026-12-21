@@ -44,9 +44,9 @@ Live Dashboard: [View on Tableau Public](https://public.tableau.com/views/HREmpl
   - `Active Employee`: `COUNT([EmployeeNumber]) - SUM([Attrition Flag])`
   - `Age Group` (`Under 25`, `25-34`, `35-44`, `45-54`, `55+`) and `Tenure Group` (`0-1`, `2-4`, `5-9`, `10+`)
 - **Files:**
-  - `dashboard/HR Employee Attrition & Churn Analysis Dashboard.twbx` — open in Tableau Desktop or Tableau Public
+  - `dashboard/hr_employee_attrition_dashboard.twbx` — open in Tableau Desktop or Tableau Public
   - `data/HR-Employee-Attrition.xlsx` — raw source dataset
 
 ## How to Open Locally
 
-Download `HR Employee Attrition & Churn Analysis Dashboard.twbx` and open it directly in **Tableau Desktop** or **Tableau Public** (free). All data and icons are packed inside the file.
+Download `hr_employee_attrition_dashboard.twbx` and open it directly in **Tableau Desktop** or **Tableau Public** (free). All data and icons are packed inside the file.
